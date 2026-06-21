@@ -1,0 +1,23 @@
+{
+    "name": "hr-management/system",
+    "description": "HR Management System for 500+ Employees",
+    "type": "project",
+    "require": {
+        "php": ">=8.3",
+        "ext-pdo": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        },
+        "files": [
+            "app/Helpers/Functions.php"
+        ]
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "@php -r \"if(file_exists('.env.example') && !file_exists('.env')) copy('.env.example', '.env');\""
+        ]
+    }
+}

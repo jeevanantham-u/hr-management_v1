@@ -1,0 +1,74 @@
+[2026-06-20 10:28:37] [error] Call to a member function middleware() on null
+#0 C:\xampp\htdocs\hr-management\public\index.php(97): require()
+#1 {main}
+[2026-06-20 10:29:54] [error] Call to a member function middleware() on null
+#0 C:\xampp\htdocs\hr-management\public\index.php(97): require()
+#1 {main}
+[2026-06-20 10:30:21] [error] Call to a member function middleware() on null
+#0 C:\xampp\htdocs\hr-management\public\index.php(97): require()
+#1 {main}
+[2026-06-20 10:30:26] [error] Call to a member function middleware() on null
+#0 C:\xampp\htdocs\hr-management\public\index.php(97): require()
+#1 {main}
+[2026-06-20 10:30:28] [error] Call to a member function middleware() on null
+#0 C:\xampp\htdocs\hr-management\public\index.php(97): require()
+#1 {main}
+[2026-06-20 10:32:35] [error] Call to a member function middleware() on null
+#0 C:\xampp\htdocs\hr-management\public\index.php(97): require()
+#1 {main}
+[2026-06-20 10:39:13] [error] Class "App\Middleware\AuthMiddleware" not found
+#0 C:\xampp\htdocs\hr-management\public\index.php(100): App\Core\Router->dispatch()
+#1 {main}
+[2026-06-20 10:50:15] [error] Class "App\Controllers\AuthController" not found
+#0 C:\xampp\htdocs\hr-management\app\Core\Router.php(97): App\Core\Router->executeHandler(Array)
+#1 C:\xampp\htdocs\hr-management\public\index.php(100): App\Core\Router->dispatch()
+#2 {main}
+[2026-06-20 10:50:50] [error] Class "App\Controllers\AuthController" not found
+#0 C:\xampp\htdocs\hr-management\app\Core\Router.php(97): App\Core\Router->executeHandler(Array)
+#1 C:\xampp\htdocs\hr-management\public\index.php(100): App\Core\Router->dispatch()
+#2 {main}
+[2026-06-20 10:51:44] [error] Class "App\Services\AuthService" not found
+#0 C:\xampp\htdocs\hr-management\app\Core\Router.php(120): App\Controllers\AuthController->__construct()
+#1 C:\xampp\htdocs\hr-management\app\Core\Router.php(97): App\Core\Router->executeHandler(Array)
+#2 C:\xampp\htdocs\hr-management\public\index.php(100): App\Core\Router->dispatch()
+#3 {main}
+[2026-06-20 10:52:34] [error] Class "App\Repositories\UserRepository" not found
+#0 C:\xampp\htdocs\hr-management\app\Controllers\AuthController.php(17): App\Services\AuthService->__construct()
+#1 C:\xampp\htdocs\hr-management\app\Core\Router.php(120): App\Controllers\AuthController->__construct()
+#2 C:\xampp\htdocs\hr-management\app\Core\Router.php(97): App\Core\Router->executeHandler(Array)
+#3 C:\xampp\htdocs\hr-management\public\index.php(100): App\Core\Router->dispatch()
+#4 {main}
+[2026-06-20 10:53:14] [error] Class "App\Models\User" not found
+#0 C:\xampp\htdocs\hr-management\app\Services\AuthService.php(20): App\Repositories\UserRepository->findByEmail('admin@example.c...')
+#1 C:\xampp\htdocs\hr-management\app\Controllers\AuthController.php(30): App\Services\AuthService->login('admin@example.c...', 'admin123')
+#2 C:\xampp\htdocs\hr-management\app\Core\Router.php(121): App\Controllers\AuthController->login(Object(App\Core\Request))
+#3 C:\xampp\htdocs\hr-management\app\Core\Router.php(97): App\Core\Router->executeHandler(Array)
+#4 C:\xampp\htdocs\hr-management\public\index.php(100): App\Core\Router->dispatch()
+#5 {main}
+[2026-06-20 10:56:06] [error] Undefined constant "App\Core\Model"
+#0 [internal function]: App\Core\QueryBuilder->{closure:App\Core\QueryBuilder::get():199}(Array)
+#1 C:\xampp\htdocs\hr-management\app\Core\Model.php(198): array_map(Object(Closure), Array)
+#2 C:\xampp\htdocs\hr-management\app\Core\Model.php(207): App\Core\QueryBuilder->get()
+#3 C:\xampp\htdocs\hr-management\app\Models\User.php(22): App\Core\QueryBuilder->first()
+#4 C:\xampp\htdocs\hr-management\app\Repositories\UserRepository.php(16): App\Models\User::findByEmail('admin@example.c...')
+#5 C:\xampp\htdocs\hr-management\app\Services\AuthService.php(20): App\Repositories\UserRepository->findByEmail('admin@example.c...')
+#6 C:\xampp\htdocs\hr-management\app\Controllers\AuthController.php(30): App\Services\AuthService->login('admin@example.c...', 'admin123')
+#7 C:\xampp\htdocs\hr-management\app\Core\Router.php(121): App\Controllers\AuthController->login(Object(App\Core\Request))
+#8 C:\xampp\htdocs\hr-management\app\Core\Router.php(97): App\Core\Router->executeHandler(Array)
+#9 C:\xampp\htdocs\hr-management\public\index.php(100): App\Core\Router->dispatch()
+#10 {main}
+[2026-06-20 10:57:16] [error] Call to undefined method App\Core\QueryBuilder::where()
+#0 C:\xampp\htdocs\hr-management\app\Models\User.php(22): App\Core\Model::where('email', '=')
+#1 C:\xampp\htdocs\hr-management\app\Repositories\UserRepository.php(16): App\Models\User::findByEmail('admin@example.c...')
+#2 C:\xampp\htdocs\hr-management\app\Services\AuthService.php(20): App\Repositories\UserRepository->findByEmail('admin@example.c...')
+#3 C:\xampp\htdocs\hr-management\app\Controllers\AuthController.php(30): App\Services\AuthService->login('admin@example.c...', 'admin123')
+#4 C:\xampp\htdocs\hr-management\app\Core\Router.php(121): App\Controllers\AuthController->login(Object(App\Core\Request))
+#5 C:\xampp\htdocs\hr-management\app\Core\Router.php(97): App\Core\Router->executeHandler(Array)
+#6 C:\xampp\htdocs\hr-management\public\index.php(100): App\Core\Router->dispatch()
+#7 {main}
+[2026-06-20 10:57:49] [error] Class "App\Exceptions\UnauthorizedException" not found
+#0 C:\xampp\htdocs\hr-management\app\Controllers\AuthController.php(30): App\Services\AuthService->login('admin@example.c...', 'admin123')
+#1 C:\xampp\htdocs\hr-management\app\Core\Router.php(121): App\Controllers\AuthController->login(Object(App\Core\Request))
+#2 C:\xampp\htdocs\hr-management\app\Core\Router.php(97): App\Core\Router->executeHandler(Array)
+#3 C:\xampp\htdocs\hr-management\public\index.php(100): App\Core\Router->dispatch()
+#4 {main}
